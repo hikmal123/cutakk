@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../models/menu.dart';
+import '../utils/harga.dart';
 import 'receipt_page.dart';
 
 class PaymentPage extends StatefulWidget {
@@ -120,6 +121,9 @@ class _PaymentPageState extends State<PaymentPage> {
 
   @override
   Widget build(BuildContext context) {
+    final biayaLayanan = hitungBiayaLayanan(widget.subtotal);
+    final totalPembayaran = hitungTotal(widget.subtotal);
+
     return Scaffold(
       backgroundColor: background,
       appBar: AppBar(
@@ -206,6 +210,23 @@ class _PaymentPageState extends State<PaymentPage> {
                       ),
                     ],
                   ),
+                  const SizedBox(height: 10),
+                  Row(
+                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                    children: [
+                      const Text(
+                        'Biaya layanan (5%)',
+                        style: TextStyle(color: muted, fontSize: 12),
+                      ),
+                      Text(
+                        formatHarga(biayaLayanan),
+                        style: const TextStyle(
+                          fontWeight: FontWeight.bold,
+                          color: brown,
+                        ),
+                      ),
+                    ],
+                  ),
                   const SizedBox(height: 12),
                   Row(
                     mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -218,7 +239,7 @@ class _PaymentPageState extends State<PaymentPage> {
                         ),
                       ),
                       Text(
-                        formatHarga(widget.subtotal),
+                        formatHarga(totalPembayaran),
                         style: const TextStyle(
                           fontSize: 18,
                           fontWeight: FontWeight.bold,

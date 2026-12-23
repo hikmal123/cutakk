@@ -6,6 +6,7 @@ import 'profile_page.dart';
 
 import '../data/menu_data.dart';
 import '../models/menu.dart';
+import '../utils/harga.dart';
 
 class HomePage extends StatefulWidget {
   const HomePage({super.key});
@@ -49,6 +50,12 @@ class _HomePageState extends State<HomePage> {
       return total + (menu.harga * (cart[menu.nama] ?? 0));
     });
   }
+
+  // BIAYA LAYANAN 5%
+  int get cartServiceFee => hitungBiayaLayanan(cartSubtotal);
+
+  // TOTAL PEMBAYARAN KERANJANG
+  int get cartTotal => hitungTotal(cartSubtotal);
 
   // MEMERIKSA HARGA MENU
   bool get hasUnpricedItems {
@@ -888,6 +895,23 @@ class _HomePageState extends State<HomePage> {
                       ),
                     ],
                   ),
+                  const SizedBox(height: 8),
+                  Row(
+                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                    children: [
+                      const Text(
+                        'Biaya layanan (5%)',
+                        style: TextStyle(color: muted),
+                      ),
+                      Text(
+                        formatHarga(cartServiceFee),
+                        style: const TextStyle(
+                          fontWeight: FontWeight.bold,
+                          color: brown,
+                        ),
+                      ),
+                    ],
+                  ),
 
                   if (hasUnpricedItems) ...[
                     const SizedBox(height: 8),
@@ -911,7 +935,7 @@ class _HomePageState extends State<HomePage> {
                         ),
                       ),
                       Text(
-                        formatHarga(cartSubtotal),
+                        formatHarga(cartTotal),
                         style: const TextStyle(
                           fontSize: 18,
                           fontWeight: FontWeight.bold,

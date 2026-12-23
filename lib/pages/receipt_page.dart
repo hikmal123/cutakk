@@ -1,6 +1,7 @@
 
 import 'package:material_ui/material_ui.dart';
 import '../models/menu.dart';
+import '../utils/harga.dart';
 
 class ReceiptPage extends StatelessWidget {
   final List<Menu> menus;
@@ -31,6 +32,8 @@ class ReceiptPage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final biayaLayanan = hitungBiayaLayanan(subtotal);
+    final total = hitungTotal(subtotal);
     final now = DateTime.now();
 
     final tanggal =
@@ -203,6 +206,7 @@ class ReceiptPage extends StatelessWidget {
                   ),
 
                   receiptRow('Subtotal', formatHarga(subtotal)),
+                  receiptRow('Biaya layanan (5%)', formatHarga(biayaLayanan)),
 
                   const SizedBox(height: 12),
 
@@ -224,7 +228,7 @@ class ReceiptPage extends StatelessWidget {
                           ),
                         ),
                         Text(
-                          formatHarga(subtotal),
+                          formatHarga(total),
                           style: const TextStyle(
                             fontSize: 18,
                             fontWeight: FontWeight.bold,

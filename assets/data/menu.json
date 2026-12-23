@@ -1,0 +1,138 @@
+[
+  {
+    "id": "nasi_goreng_cutakk",
+    "nama": "Nasi Goreng Cutakk",
+    "kategori": "Makanan",
+    "harga": 32000,
+    "deskripsi": "Nasi goreng gurih dengan telur, ayam suwir, acar, dan kerupuk.",
+    "gambar": "assets/menu/nasi_goreng_cutakk.jpeg"
+  },
+  {
+    "id": "chicken_katsu",
+    "nama": "Chicken Katsu",
+    "kategori": "Makanan",
+    "harga": 35000,
+    "deskripsi": "Ayam katsu renyah, nasi hangat, salad segar, dan saus spesial.",
+    "gambar": "assets/menu/chicken_katsu.jpeg"
+  },
+  {
+    "id": "americano",
+    "nama": "Americano",
+    "kategori": "Minuman",
+    "harga": 22000,
+    "deskripsi": "Espresso pilihan dengan air, menghadirkan rasa kopi yang bersih dan tegas.",
+    "gambar": "assets/menu/americano.jpeg"
+  },
+  {
+    "id": "caffe_latte",
+    "nama": "Caffe Latte",
+    "kategori": "Minuman",
+    "harga": 28000,
+    "deskripsi": "Espresso dan susu lembut dengan karakter kopi yang seimbang.",
+    "gambar": "assets/menu/caffe_latte.jpeg"
+  },
+  {
+    "id": "cappuccino",
+    "nama": "Cappuccino",
+    "kategori": "Minuman",
+    "harga": 28000,
+    "deskripsi": "Espresso, susu, dan foam tebal untuk jeda yang lebih hangat.",
+    "gambar": "assets/menu/cappuccino.jpeg"
+  },
+  {
+    "id": "kopi_susu_aren",
+    "nama": "Kopi Susu Aren",
+    "kategori": "Minuman",
+    "harga": 26000,
+    "deskripsi": "Espresso, susu segar, dan manis alami gula aren.",
+    "gambar": "assets/menu/kopi_susu_aren.jpeg"
+  },
+  {
+    "id": "vanilla_latte",
+    "nama": "Vanilla Latte",
+    "kategori": "Minuman",
+    "harga": 30000,
+    "deskripsi": "Latte lembut dengan aroma vanilla yang menenangkan.",
+    "gambar": "assets/menu/vanilla_latte.jpeg"
+  },
+  {
+    "id": "caramel_macchiato",
+    "nama": "Caramel Macchiato",
+    "kategori": "Minuman",
+    "harga": 32000,
+    "deskripsi": "Espresso berlapis susu dengan sentuhan karamel.",
+    "gambar": "assets/menu/caramel_macchiato.jpeg"
+  },
+  {
+    "id": "matcha_latte",
+    "nama": "Matcha Latte",
+    "kategori": "Minuman",
+    "harga": 30000,
+    "deskripsi": "Matcha dengan aroma earthy dan susu yang creamy.",
+    "gambar": "assets/menu/matcha_latte.jpeg"
+  },
+  {
+    "id": "chocolate",
+    "nama": "Chocolate",
+    "kategori": "Minuman",
+    "harga": 28000,
+    "deskripsi": "Cokelat pekat dan susu segar, lembut di setiap tegukan.",
+    "gambar": "assets/menu/chocolate.jpeg"
+  },
+  {
+    "id": "lemon_tea",
+    "nama": "Lemon Tea",
+    "kategori": "Minuman",
+    "harga": 20000,
+    "deskripsi": "Teh harum dengan kesegaran lemon pilihan.",
+    "gambar": "assets/menu/lemon_tea.jpeg"
+  },
+  {
+    "id": "peach_tea",
+    "nama": "Peach Tea",
+    "kategori": "Minuman",
+    "harga": 24000,
+    "deskripsi": "Teh ringan dengan aroma dan manis buah peach.",
+    "gambar": "assets/menu/peach_tea.jpeg"
+  },
+  {
+    "id": "classic_croissant",
+    "nama": "Classic Croissant",
+    "kategori": "Dessert",
+    "harga": 24000,
+    "deskripsi": "Croissant berlapis dengan aroma butter dan kulit renyah.",
+    "gambar": "assets/menu/classic_croissant.jpeg"
+  },
+  {
+    "id": "chocolate_brownie",
+    "nama": "Chocolate Brownie",
+    "kategori": "Dessert",
+    "harga": 26000,
+    "deskripsi": "Brownie cokelat fudgy dengan rasa yang kaya.",
+    "gambar": "assets/menu/chocolate_brownie.jpeg"
+  },
+  {
+    "id": "basque_cheesecake",
+    "nama": "Basque Cheesecake",
+    "kategori": "Dessert",
+    "harga": 32000,
+    "deskripsi": "Cheesecake lembut dengan permukaan karamel panggang.",
+    "gambar": "assets/menu/basque_cheesecake.jpeg"
+  },
+  {
+    "id": "tiramisu",
+    "nama": "Tiramisu",
+    "kategori": "Dessert",
+    "harga": 32000,
+    "deskripsi": "Lapisan krim mascarpone, kopi, dan taburan kakao.",
+    "gambar": "assets/menu/tiramisu.jpeg"
+  },
+  {
+    "id": "cinnamon_roll",
+    "nama": "Cinnamon Roll",
+    "kategori": "Dessert",
+    "harga": 26000,
+    "deskripsi": "Roti kayu manis empuk dengan cream cheese glaze.",
+    "gambar": "assets/menu/cinnamon_roll.jpeg"
+  }
+]

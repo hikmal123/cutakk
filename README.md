@@ -1,17 +1,65 @@
-# praktikum_interaktif
+# CUTAKK
 
-A new Flutter project.
+Aplikasi katalog dan pemesanan kafe berbasis Flutter. Proyek capstone Pemrograman Mobile (INF23531), Informatika, Universitas Muhammadiyah Sidoarjo. Aplikasi ini melanjutkan proyek UTS kelompok: [Tugas-UTS-](https://github.com/NathasyaDyah/Tugas-UTS-).
 
-## Getting Started
+## Status
 
-This project is a starting point for a Flutter application.
+**Sprint 1: rangka aplikasi.** Semua halaman utama tampil dengan data contoh, navigasi dan tema sudah berjalan. Login dan pendaftaran baru memeriksa isian form, belum terhubung ke Firebase.
 
-A few resources to get you started if this is your first Flutter project:
+| Fitur | Sprint 1 | Rencana Sprint 2 |
+|---|---|---|
+| Daftar, login, logout | Tampilan dan validasi form | Firebase Authentication |
+| Katalog, kategori, pencarian | Berjalan dengan data lokal | Data dari Cloud Firestore |
+| Favorit | Berjalan selama aplikasi terbuka | Tersimpan per akun |
+| Keranjang | Tambah, ubah jumlah, hapus | CRUD tersimpan di Firestore |
+| Pembayaran dan struk | Simulasi | Pesanan tersimpan |
+| Riwayat pesanan | Data contoh | Data pesanan pengguna |
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Desain
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Wireframe dan desain layar: [Figma](https://www.figma.com/design/tm8IemKCi1avSUkgmN9E5J/Untitled?node-id=6-1783)
+
+## Struktur folder
+
+```
+lib/
+├─ main.dart     titik masuk dan rute halaman
+├─ theme.dart    warna dan tema global
+├─ data/         data contoh
+├─ models/       bentuk data
+├─ pages/        satu berkas per halaman
+├─ services/     akses data (diisi di Sprint 2)
+├─ utils/        fungsi validasi
+└─ widgets/      komponen yang dipakai ulang
+```
+
+## Cara menjalankan
+
+Membutuhkan Flutter 3.47 atau lebih baru.
+
+```bash
+git clone https://github.com/hikmal123/cutakk.git
+cd cutakk
+flutter pub get
+flutter run
+```
+
+Menjalankan pengujian:
+
+```bash
+flutter test
+```
+
+## Rencana pembagian tugas
+
+| Anggota | Tugas |
+|---|---|
+| Muhammad Hikmal Fadian | Koordinator, repositori, halaman Onboarding dan Riwayat pesanan |
+| Salendra Rakha Wijaya | Programmer utama, Firebase, CRUD keranjang |
+| Zazqya Wachda Zahara | Data dan foto menu |
+| Elma Ardelia | Dokumentasi dan laporan |
+| Nathasya Dyah Ayu Anggraeni | Pengujian dan ikon aplikasi |
+
+## Alur kerja
+
+Setiap anggota bekerja di cabang sendiri, lalu perubahannya digabung ke `main` lewat Pull Request.
